@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Montserrat:wght@400;600;700&family=Oswald:wght@600;700&display=swap"
+        rel="stylesheet">
+    <title>مايك منتزر | تدريب شخصي بنظام Heavy Duty</title>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="#home"><span>ما</span>يك منتزر.</a>
+
+        <nav class="navbar" id="mainNav">
+            <a class="home" href="#home">الرئيسية</a>
+            <a href="#transformations">التحولات</a>
+            <a href="#rating">آراء المتدربين</a>
+            <a href="#about">من أنا</a>
+            <a href="#services">الباقات</a>
+            <a href="#faq">الأسئلة الشائعة</a>
+            <a class="contact-me mobile-contact" href="#contact">تواصل معي</a>
+            <button type="button" class="lang-switch" id="langSwitch" data-lang="ar">EN</button>
+        </nav>
+
+        <div class="header-right">
+            <a class="contact-me desktop-contact" href="#contact">تواصل معي</a>
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="فتح القائمة" aria-expanded="false">
+                ☰
+            </button>
+        </div>
+    </header>
+
+  <section class="hero" id="home">
+    <!-- صورة الهيرو الخاصة بشاشة الموبايل -->
+    <div class="hero-bg-mobile" aria-hidden="true"></div>
+
+    <div class="hero-content">
+        <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            الكوتش <span class="coach-name">مايك منتزر</span> • تدريب شخصي
+        </div>
+
+        <h1>تدرّب بجدّية.<br>ابنِ <span class="highlight">قوة حقيقية.</span></h1>
+
+        <p>بدون حشو أو تضييع وقت. سأنقلك من الترهل والثبات في المستوى إلى جسم ناشف، صلب، ومكتنز بالعضلات بأسلوب <span dir="ltr">Heavy Duty</span> المبني على العلم.</p>
+
+        <div class="hero-buttons">
+            <a href="#contact" class="btn-primary">ابدأ تحوّلك الآن</a>
+            <a href="#transformations" class="btn-secondary">شاهد النتائج</a>
+        </div>
+
+        <div class="hero-stats">
+            <div class="stat-item">
+                <h3>+150</h3>
+                <span>متدرب حققوا نتائج</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <h3>100%</h3>
+                <span>خطط مخصصة بالكامل</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <h3>4.9★</h3>
+                <span>تقييم المتدربين</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="transformations" id="transformations">
+        <div class="section-header">
+            <span class="section-tag">نتائج مثبتة</span>
+            <h2>أشخاص حقيقيون. نتائج <span class="highlight">HEAVY DUTY</span> حقيقية.</h2>
+            <p>اسحب المؤشر على كل صورة لترى الفرق الذي يصنعه الالتزام والبرمجة التدريبية الصحيحة.</p>
+        </div>
+
+        <div class="cards-grid">
+            <!-- البطاقة الأولى -->
+            <div class="trans-card">
+                <div class="compare-box" data-slider>
+                    <img src="images/after1.png" alt="بعد التحول" class="img-after">
+                    <span class="badge-after">بعد</span>
+
+                    <div class="img-before-wrap">
+                        <img src="images/before1.png" alt="قبل التحول" class="img-before">
+                        <span class="badge-before">قبل</span>
+                    </div>
+
+                    <div class="slider-line">
+                        <div class="slider-handle">↔</div>
+                    </div>
+                </div>
+
+                <div class="card-info">
+                    <div class="client-top">
+                        <h3>أحمد ك.</h3>
+                        <span class="duration-pill">16 أسبوع</span>
+                    </div>
+                    <p class="client-quote">"تخلصت من دهون البطن العنيدة مع بناء سماكة عضلية واضحة في الصدر والأكتاف."</p>
+                    <div class="metrics-row">
+                        <div class="metric">
+                            <span class="m-value" dir="ltr">-14 KG</span>
+                            <span class="m-label">خسارة دهون</span>
+                        </div>
+                        <div class="metric">
+                            <span class="m-value" dir="ltr">+3.5 KG</span>
+                            <span class="m-label">عضل صافي</span>
+                        </div>
+                        <div class="metric">
+                            <span class="m-value">1800</span>
+                            <span class="m-label">سعرة / يوم</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- البطاقة الثانية -->
+            <div class="trans-card">
+                <div class="compare-box" data-slider>
+                    <img src="images/after2.png" alt="بعد التحول" class="img-after">
+                    <span class="badge-after">بعد</span>
+
+                    <div class="img-before-wrap">
+                        <img src="images/before2.png" alt="قبل التحول" class="img-before">
+                        <span class="badge-before">قبل</span>
+                    </div>
+
+                    <div class="slider-line">
+                        <div class="slider-handle">↔</div>
+                    </div>
+                </div>
+
+                <div class="card-info">
+                    <div class="client-top">
+                        <h3>عمر م.</h3>
+                        <span class="duration-pill">12 أسبوع</span>
+                    </div>
+                    <p class="client-quote">"تدرّبت 4 أيام بالأسبوع بدون إرهاق الكارديو الطويل، ووصلت لأقوى مستوى لي على الإطلاق."</p>
+                    <div class="metrics-row">
+                        <div class="metric">
+                            <span class="m-value" dir="ltr">-9 KG</span>
+                            <span class="m-label">نزول وزن</span>
+                        </div>
+                        <div class="metric">
+                            <span class="m-value" dir="ltr">+45 KG</span>
+                            <span class="m-label">رقم ديدليفت</span>
+                        </div>
+                        <div class="metric">
+                            <span class="m-value">11%</span>
+                            <span class="m-label">نسبة الدهون</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- البطاقة الثالثة -->
+            <div class="trans-card">
+                <div class="compare-box" data-slider>
+                    <img src="images/after4.png" alt="بعد التحول" class="img-after">
+                    <span class="badge-after">بعد</span>
+
+                    <div class="img-before-wrap">
+                        <img src="images/before4.png" alt="قبل التحول" class="img-before">
+                        <span class="badge-before">قبل</span>
+                    </div>
+
+                    <div class="slider-line">
+                        <div class="slider-handle">↔</div>
+                    </div>
+                </div>
+
+                <div class="card-info">
+                    <div class="client-top">
+                        <h3>طارق س.</h3>
+                        <span class="duration-pill">20 أسبوع</span>
+                    </div>
+                    <p class="client-quote">"انتقلت من جسم نحيف مع دهون وثقة معدومة إلى بنية ممتلئة تليق بكل قميص أرتديه."</p>
+                    <div class="metrics-row">
+                        <div class="metric">
+                            <span class="m-value" dir="ltr">+7 KG</span>
+                            <span class="m-label">زيادة عضلية</span>
+                        </div>
+                        <div class="metric">
+                            <span class="m-value" dir="ltr">-6 CM</span>
+                            <span class="m-label">محيط الخصر</span>
+                        </div>
+                        <div class="metric">
+                            <span class="m-value">100%</span>
+                            <span class="m-label">طبيعي بالكامل</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+    document.querySelectorAll('[data-slider]').forEach(box => {
+        const beforeWrap = box.querySelector('.img-before-wrap');
+        const beforeImg = box.querySelector('.img-before');
+        const line = box.querySelector('.slider-line');
+        let isDragging = false;
+
+        // إبقاء الحاوية الداخلية بـ LTR لضمان دقة قص الصور عند السحب باليمين واليسار
+        box.style.direction = 'ltr';
+
+        const syncWidth = () => {
+            beforeImg.style.width = `${box.offsetWidth}px`;
+        };
+        syncWidth();
+        window.addEventListener('resize', syncWidth);
+
+        const moveSlider = (clientX) => {
+            const rect = box.getBoundingClientRect();
+            let pos = ((clientX - rect.left) / rect.width) * 100;
+            pos = Math.max(5, Math.min(95, pos));
+            beforeWrap.style.width = `${pos}%`;
+            line.style.left = `${pos}%`;
+        };
+
+        box.addEventListener('mousedown', (e) => { isDragging = true; moveSlider(e.clientX); });
+        window.addEventListener('mouseup', () => { isDragging = false; });
+        window.addEventListener('mousemove', (e) => { if (isDragging) moveSlider(e.clientX); });
+
+        box.addEventListener('touchstart', (e) => { isDragging = true; moveSlider(e.touches[0].clientX); }, { passive: true });
+        window.addEventListener('touchend', () => { isDragging = false; });
+        window.addEventListener('touchmove', (e) => { if (isDragging) moveSlider(e.touches[0].clientX); }, { passive: true });
+    });
+    </script>
+
+    <section class="client-rating" id="rating">
+        <div class="section-header">
+            <span class="section-tag">آراء المتدربين</span>
+            <h2>موثوق من قبل <span class="highlight">متدربين</span> ملتزمين.</h2>
+            <p>بدون مبالغات فارغة. هذا ما يقوله المتدربون الحقيقيون عن التدريب، المتابعة، والنتائج.</p>
+        </div>
+
+        <div class="rating-summary">
+            <div class="rating-score-box">
+                <div class="big-score">4.9<span>/5</span></div>
+                <div class="stars-row">★★★★★</div>
+                <p>بناءً على <strong>+120</strong> تحوّل موثّق</p>
+            </div>
+
+            <div class="rating-bars">
+                <div class="bar-item">
+                    <span>5 ★</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 92%;"></div></div>
+                    <span class="bar-percent">92%</span>
+                </div>
+                <div class="bar-item">
+                    <span>4 ★</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 8%;"></div></div>
+                    <span class="bar-percent">8%</span>
+                </div>
+                <div class="bar-item">
+                    <span>3 ★</span>
+                    <div class="bar-track"><div class="bar-fill" style="width: 0%;"></div></div>
+                    <span class="bar-percent">0%</span>
+                </div>
+            </div>
+
+            <div class="rating-highlights">
+                <div class="highlight-pill">✓ دعم متواصل عبر واتساب 24/7</div>
+                <div class="highlight-pill">✓ خطط وجبات وماكروز مخصصة</div>
+                <div class="highlight-pill">✓ مراجعة أسبوعية لتكنيك التمارين</div>
+            </div>
+        </div>
+
+        <div class="reviews-grid">
+            <!-- رأي 1 -->
+            <div class="review-card">
+                <div class="review-top">
+                    <div class="stars">★★★★★</div>
+                    <span class="verified-badge">✓ متدرب موثّق</span>
+                </div>
+                <p class="review-text">
+                    "ضيّعت سنتين بالتخمين في التمرين وتجويع نفسي. خلال 3 أشهر هنا، قوتي تضاعفت وظهرت عضلات بطني لأول مرة بدون حرمان من الأكل الحقيقي."
+                </p>
+                <div class="reviewer-footer">
+                    <div class="avatar">YD</div>
+                    <div class="reviewer-info">
+                        <h4>يزن الدلاهمة</h4>
+                        <span>خسر 11 كغ • تدريب أونلاين</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- رأي 2 -->
+            <div class="review-card featured-review">
+                <div class="review-top">
+                    <div class="stars">★★★★★</div>
+                    <span class="verified-badge">✓ متدرب موثّق</span>
+                </div>
+                <p class="review-text">
+                    "أسلوب Heavy Duty غيّر كل شيء بالنسبة لي. وقت أقل في الجيم، شدة أعلى بكثير، والمتابعة الأسبوعية أبقتني ملتزماً حتى في أصعب أسابيع العمل."
+                </p>
+                <div class="reviewer-footer">
+                    <div class="avatar">KH</div>
+                    <div class="reviewer-info">
+                        <h4>خالد حداد</h4>
+                        <span>+5 كغ عضل صافي • 16 أسبوع</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- رأي 3 -->
+            <div class="review-card">
+                <div class="review-top">
+                    <div class="stars">★★★★★</div>
+                    <span class="verified-badge">✓ متدرب موثّق</span>
+                </div>
+                <p class="review-text">
+                    "أفضل استثمار عملته لصحتي وثقتي بنفسي. كل تمرين له شرح واضح بالفيديو، وأي سؤال أرسله على واتساب أجد عليه إجابة مباشرة وعملية."
+                </p>
+                <div class="reviewer-footer">
+                    <div class="avatar">RS</div>
+                    <div class="reviewer-info">
+                        <h4>رامي صالح</h4>
+                        <span>إعادة تشكيل الجسم • 12 أسبوع</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-me" id="about">
+        <div class="about-container">
+            <div class="about-image-wrap">
+                <div class="about-frame"></div>
+                <img src="images/mike.png" alt="مدرب ولاعب كمال أجسام محترف" class="about-img">
+                <div class="exp-badge">
+                    <span class="exp-number">PRO</span>
+                    <span class="exp-text">بطاقة احتراف IFBB<br>منذ 2019</span>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <span class="section-tag">عن المدرب • لاعب محترف</span>
+                <h2>مُختبَر على المسرح. <span class="highlight">مُثبَت بالحديد.</span></h2>
+                <p class="about-lead">
+                    حاصل على بطاقة الاحتراف منذ <strong>2019</strong>، <strong>3 ميداليات ذهبية</strong> على المسرح، وأكثر من <strong>5 سنوات</strong> في تدريب اللاعبين لتحقيق تحولات جسدية حقيقية. لا أبيع أوهاماً أو ساعات لا تنتهي على جهاز المشي—بل أدرّبك من واقع خبرة عملية تحت الضغط الحقيقي.
+                </p>
+                <p class="about-desc">
+                    التحضير للبطولات علّمني كيف يصنع كل غرام طعام، وكل جولة ثقيلة، وكل ساعة استشفاء فرقاً ملموساً. اليوم أنقل هذه الدقة الصارمة إلى تدريبك—بما يناسب جسمك، جدولك، وهدفك دون تدمير حياتك اليومية.
+                </p>
+
+                <div class="pro-honors">
+                    <div class="honor-box">
+                        <span class="honor-val">2019</span>
+                        <span class="honor-lbl">بطاقة الاحتراف</span>
+                    </div>
+                    <div class="honor-box">
+                        <span class="honor-val">3× ذهب</span>
+                        <span class="honor-lbl">ميداليات بطولات</span>
+                    </div>
+                    <div class="honor-box">
+                        <span class="honor-val">+5 سنوات</span>
+                        <span class="honor-lbl">خبرة تدريبية</span>
+                    </div>
+                </div>
+
+                <div class="about-pillars">
+                    <div class="pillar">
+                        <span class="pillar-num">01</span>
+                        <div>
+                            <h4>شدة أبطال، بدون حشو</h4>
+                            <p>جولات عمل عالية التركيز، حجم تدريبي ذكي، واستشفاء محسوب لتجعل كل تمرين مثمراً.</p>
+                        </div>
+                    </div>
+                    <div class="pillar">
+                        <span class="pillar-num">02</span>
+                        <div>
+                            <h4>تغذية دقيقة قابلة للاستمرار</h4>
+                            <p>أرقام مدروسة ووجبات حقيقية تحرق الدهون أو تبني كتلة عضلية صلبة دون حرمان.</p>
+                        </div>
+                    </div>
+                    <div class="pillar">
+                        <span class="pillar-num">03</span>
+                        <div>
+                            <h4>متابعة مباشرة لتطورك</h4>
+                            <p>تقييم صريح، تصحيح أداء، وتعديلات أسبوعية مبنية على أرقامك الفعلية لا التخمين.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-cta">
+                    <a href="#contact" class="btn-primary">احجز مقعدك الآن</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="section-header">
+            <span class="section-tag">باقات التدريب</span>
+            <h2>اختر خطة <span class="highlight">التحوّل</span> المناسبة لك.</h2>
+            <p>كل خطة تُبنى من الصفر حول جسمك، جدولك، وأهدافك. لا وجود لملفات جاهزة منسوخة.</p>
+        </div>
+
+        <div class="pricing-grid">
+            <!-- الباقة الأولى: 4 أسابيع -->
+            <div class="plan-card">
+                <div class="plan-header">
+                    <span class="plan-tier">البداية</span>
+                    <h3>انطلاقة 4 أسابيع</h3>
+                    <p class="plan-sub">مثالية لكسر ثبات المستوى وبناء زخم الانطلاق.</p>
+                </div>
+
+                <div class="plan-price">
+                    <span class="currency">دينار</span>
+                    <span class="amount">50</span>
+                    <span class="period">/ شهرياً</span>
+                </div>
+
+                <ul class="plan-features">
+                    <li><span class="check">✓</span> جدول تدريب Heavy Duty مخصص لك</li>
+                    <li><span class="check">✓</span> حساب السعرات والماكروز بدقة</li>
+                    <li><span class="check">✓</span> الوصول لمكتبة فيديوهات التمارين</li>
+                    <li><span class="check">✓</span> متابعة وتقييم كل أسبوعين</li>
+                    <li class="disabled"><span class="cross">✕</span> أولوية الرد المباشر 24/7 على واتساب</li>
+                </ul>
+
+                <a href="#contact" class="btn-plan open-plan-modal" data-plan="starter">ابدأ الآن</a>
+            </div>
+
+            <!-- الباقة الثانية: 12 أسبوع (الأكثر طلباً) -->
+            <div class="plan-card popular-plan">
+                <div class="popular-ribbon">الأكثر طلباً</div>
+                <div class="plan-header">
+                    <span class="plan-tier">التحوّل الكامل</span>
+                    <h3>برنامج 12 أسبوع HEAVY DUTY</h3>
+                    <p class="plan-sub">تغيير شامل لبنية الجسم مع التزام ومتابعة كاملة.</p>
+                </div>
+
+                <div class="plan-price">
+                    <span class="currency">دينار</span>
+                    <span class="amount">120</span>
+                    <span class="period">/ 3 أشهر</span>
+                </div>
+
+                <ul class="plan-features">
+                    <li><span class="check">✓</span> خطة تدريب وتدرّج أحمال مفصّلة بالكامل</li>
+                    <li><span class="check">✓</span> نظام غذائي مرن (من الأكل الذي تحبه)</li>
+                    <li><span class="check">✓</span> متابعة أسبوعية وتعديل مستمر للخطة</li>
+                    <li><span class="check">✓</span> مراجعة فيديو لأدائك في الأوزان الثقيلة</li>
+                    <li><span class="check">✓</span> تواصل مباشر عبر واتساب (رد خلال 24 ساعة)</li>
+                </ul>
+
+                <a href="#contact" class="btn-plan btn-plan-gold open-plan-modal" data-plan="heavy-duty">ابدأ خطة الـ 12 أسبوع</a>
+            </div>
+
+            <!-- الباقة الثالثة: VIP -->
+            <div class="plan-card">
+                <div class="plan-header">
+                    <span class="plan-tier">نخبة 1-على-1</span>
+                    <h3>تدريب VIP الاحترافي</h3>
+                    <p class="plan-sub">أقصى درجات الدقة للرياضيين الجادين وأصحاب الجداول المزدحمة.</p>
+                </div>
+
+                <div class="plan-price">
+                    <span class="currency">دينار</span>
+                    <span class="amount">200</span>
+                    <span class="period">/ 3 أشهر</span>
+                </div>
+
+                <ul class="plan-features">
+                    <li><span class="check">✓</span> تشمل جميع مزايا باقة الـ 12 أسبوع</li>
+                    <li><span class="check">✓</span> مكالمة فيديو فردية كل أسبوعين</li>
+                    <li><span class="check">✓</span> بروتوكول مكملات واستشفاء مخصص</li>
+                    <li><span class="check">✓</span> تواصل صوتي وكتابي في نفس اليوم عبر واتساب</li>
+                    <li><span class="check">✓</span> خيار التجهيز لجلسة تصوير أو بطولة</li>
+                </ul>
+
+                <a href="#contact" class="btn-plan open-plan-modal" data-plan="vip">قدّم على باقة VIP</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+        <div class="section-header">
+            <span class="section-tag">الأسئلة الشائعة • إجابات صريحة</span>
+            <h2>أسئلة يطرحها <span class="highlight">المتدربون.</span></h2>
+            <p>بدون لف ودوران أو أعذار. إجابات واضحة قبل أن تحجز مكانك.</p>
+        </div>
+
+        <div class="faq-list">
+            <!-- سؤال 1 -->
+            <div class="faq-item active">
+                <button class="faq-question" type="button" aria-expanded="true">
+                    <span>هل أحتاج لقضاء ساعتين يومياً في الجيم؟</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        لا. الحجم التدريبي العشوائي يستنزف طاقتك ويعطّل الاستشفاء. مع جولات العمل عالية الشدة والتدرّج الذكي، تستغرق معظم الحصص <strong>45 إلى 60 دقيقة فقط</strong>—مما يمنح جسمك فرصة حقيقية للتعافي والنمو خارج الجيم.
+                    </p>
+                </div>
+            </div>
+
+            <!-- سؤال 2 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>هل سأضطر لتجويع نفسي أو أكل الدجاج المسلوق والأرز فقط؟</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        الأنظمة القاسية تفشل لأن لا أحد يستطيع الاستمرار في المعاناة. أهدافك الغذائية تُبنى حول <strong>أطعمة حقيقية ومتوفرة</strong> وماكروز عملية تستطيع الالتزام بها بسهولة—سواء كان هدفك التنشيف أو زيادة الكتلة العضلية.
+                    </p>
+                </div>
+            </div>
+
+            <!-- سؤال 3 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>هل يناسبني التدريب أونلاين إذا كان عملي مزدحماً أو بنظام الشفتات؟</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        نعم. تُصمم الخطط وفق أوقات فراغك الفعلية، سفرك، أو ساعات عملك—وليس وفق جدول مثالي خيالي. وعندما تتغير ظروف أسبوعك، نعدّل حجم التمرين والأكل لتستمر بالتقدم بدلاً من الانقطاع.
+                    </p>
+                </div>
+            </div>
+
+            <!-- سؤال 4 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>أنا مبتدئ أو مستواي ثابت منذ فترة—هل هذا النظام متقدم جداً عليّ؟</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        نقطة بدايتك هي التي تحدد خطة التدرّج، وليس برنامجاً عشوائياً للاستعراض. المبتدئون يبنون تكنيكاً صلباً وقوة سريعة، بينما يكسر أصحاب الخبرة حاجز الثبات عبر ضبط الشدة والاستشفاء بدقة.
+                    </p>
+                </div>
+            </div>
+
+            <!-- سؤال 5 -->
+            <div class="faq-item">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    <span>كيف تتم المتابعة وتصحيح أداء التمارين؟</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>
+                        ترسل تحديثاً أسبوعياً لتطورك (الوزن، القياسات، الصور، وملاحظات التمرين) لإجراء التعديلات اللازمة—ويمكنك إرسال فيديوهات لتمارينك لتصحيح التكنيك والتواصل عبر واتساب حسب باقتك.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="faq-bottom-cta">
+            <p>ما زلت متردداً؟ أرسل رسالة واحصل على إجابة مباشرة.</p>
+            <a href="#contact" class="btn-primary">اسأل الكوتش</a>
+        </div>
+    </section>
+
+    <script>
+    document.querySelectorAll('.faq-question').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const currentItem = btn.parentElement;
+            const isOpen = currentItem.classList.contains('active');
+
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+                const qBtn = item.querySelector('.faq-question');
+                if (qBtn) qBtn.setAttribute('aria-expanded', 'false');
+            });
+
+            if (!isOpen) {
+                currentItem.classList.add('active');
+                btn.setAttribute('aria-expanded', 'true');
+            }
+        });
+    });
+    </script>
+
+    <!-- نافذة تواصل سريعة -->
+    <div class="modal-backdrop" id="contactModal" aria-hidden="true">
+        <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" type="button" id="closeModal" aria-label="إغلاق">×</button>
+            <span class="section-tag">تقديم مباشر</span>
+            <h3 id="modalTitle">ابدأ مع <span class="highlight">الكوتش</span></h3>
+            <p class="modal-sub">أدخل 3 تفاصيل سريعة—وستُفتح رسالتك مباشرة على واتساب.</p>
+
+            <form id="quickLeadForm" class="lead-form">
+                <div class="form-group">
+                    <label for="clientName">اسمك الكامل</label>
+                    <input type="text" id="clientName" placeholder="مثال: طارق منصور" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="clientGoal">هدفك الأساسي</label>
+                    <select id="clientGoal">
+                        <option value="حرق الدهون والتنشيف">حرق الدهون والتنشيف</option>
+                        <option value="زيادة الكتلة العضلية والقوة">زيادة الكتلة العضلية والقوة</option>
+                        <option value="إعادة تشكيل الجسم (تنشيف وبناء)">إعادة تشكيل الجسم (تنشيف وبناء)</option>
+                        <option value="تجهيز بطولات / مسرح">تجهيز بطولات / مسرح</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="clientPlan">الباقة المفضلة</label>
+                    <select id="clientPlan">
+                        <option value="starter">انطلاقة 4 أسابيع (50 دينار)</option>
+                        <option value="heavy-duty" selected>برنامج 12 أسبوع Heavy Duty (120 دينار)</option>
+                        <option value="vip">تدريب VIP الاحترافي (200 دينار)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-primary modal-submit">المتابعة إلى واتساب ←</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const COACH_PHONE = "962790000000"; // غيّره لرقم الكوتش مع رمز الدولة بدون +
+        const modal = document.getElementById("contactModal");
+        const closeModalBtn = document.getElementById("closeModal");
+        const leadForm = document.getElementById("quickLeadForm");
+        const planSelect = document.getElementById("clientPlan");
+
+        if (!modal || !closeModalBtn || !leadForm) return;
+
+        const openModalWithPlan = (planKey = null) => {
+            if (planKey && planSelect) {
+                const exists = Array.from(planSelect.options).some(opt => opt.value === planKey);
+                if (exists) {
+                    planSelect.value = planKey;
+                    planSelect.dispatchEvent(new Event("change"));
+                }
+            }
+            modal.classList.add("open");
+            modal.setAttribute("aria-hidden", "false");
+        };
+
+        document.querySelectorAll(".open-plan-modal").forEach(btn => {
+            btn.addEventListener("click", (e) => {
+                e.preventDefault();
+                openModalWithPlan(btn.dataset.plan);
+            });
+        });
+
+        document.querySelectorAll('a[href="#contact"]:not(.open-plan-modal), .contact-me').forEach(link => {
+            link.addEventListener("click", (e) => {
+                e.preventDefault();
+                openModalWithPlan(null);
+            });
+        });
+
+        const hideModal = () => {
+            modal.classList.remove("open");
+            modal.setAttribute("aria-hidden", "true");
+        };
+
+        closeModalBtn.addEventListener("click", hideModal);
+        modal.addEventListener("click", (e) => {
+            if (e.target === modal) hideModal();
+        });
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && modal.classList.contains("open")) {
+                hideModal();
+            }
+        });
+
+        leadForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("clientName").value.trim();
+            const goal = document.getElementById("clientGoal").value;
+            const selectedPlanText = planSelect ? planSelect.options[planSelect.selectedIndex].text : "";
+
+            const text = `مرحباً كوتش، أنا ${name}. هدفي الأساسي هو: ${goal}، وأرغب بالبدء في باقة: ${selectedPlanText}.`;
+            const url = `https://wa.me/${COACH_PHONE}?text=${encodeURIComponent(text)}`;
+            window.open(url, "_blank", "noopener,noreferrer");
+            hideModal();
+        });
+    });
+    </script>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const navToggle = document.getElementById("navToggle");
+        const mainNav = document.getElementById("mainNav");
+
+        if (navToggle && mainNav) {
+            navToggle.addEventListener("click", () => {
+                const isOpen = mainNav.classList.toggle("open");
+                navToggle.setAttribute("aria-expanded", String(isOpen));
+            });
+
+            mainNav.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", () => {
+                    mainNav.classList.remove("open");
+                    navToggle.setAttribute("aria-expanded", "false");
+                });
+            });
+        }
+    });
+    </script>
+
+    <footer class="site-footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a class="footer-logo" href="#home"><span>ما</span>يك منتزر.</a>
+                <p>تدريب مبني على خبرة المسرح، تغذية مدروسة، ومتابعة حقيقية مصممة حول جدولك.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>التنقل السريع</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#transformations">التحولات</a></li>
+                    <li><a href="#rating">آراء المتدربين</a></li>
+                    <li><a href="#about">من أنا</a></li>
+                    <li><a href="#services">الباقات</a></li>
+                    <li><a href="#faq">الأسئلة الشائعة</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>التدريب والتواصل</h4>
+                <ul class="footer-links">
+                    <li><a href="#contact" class="open-plan-modal" data-plan="starter">انطلاقة 4 أسابيع</a></li>
+                    <li><a href="#contact" class="open-plan-modal" data-plan="heavy-duty">برنامج 12 أسبوع Heavy Duty</a></li>
+                    <li><a href="#contact" class="open-plan-modal" data-plan="vip">تدريب VIP الاحترافي</a></li>
+                    <li><a href="#contact" class="contact-me">تواصل مع الكوتش</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 جميع الحقوق محفوظة.</p>
+            <span>مصمم لتحقيق نتائج حقيقية</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>
